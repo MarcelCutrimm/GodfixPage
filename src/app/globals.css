@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-[#070A21] font-body text-zinc-900 antialiased; }
+:focus-visible { outline: 3px solid #0369A1; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+
+@layer components {
+  .btn { @apply inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl px-6 py-3 text-base font-bold transition-colors; }
+  .btn-green { @apply btn bg-volt text-zinc-950 hover:bg-green-400; }
+  .btn-blue { @apply btn bg-brand-dark text-white hover:bg-brand-deep; }
+  .btn-outline { @apply btn border-2 border-brand-dark text-brand-dark hover:bg-brand-dark hover:text-white; }
+  .section { @apply mx-auto max-w-6xl px-4 py-14 md:py-20; }
+  .h2 { @apply font-display text-3xl font-bold tracking-tight text-zinc-200 md:text-4xl; }
+}
+
+/* Trilhas de placa de circuito, só decorativas */
+.board-bg {
+  background-color: #070A21;
+  background-image:
+    linear-gradient(rgba(29, 14, 233, 0.255) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(25, 14, 233, 0.193) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
